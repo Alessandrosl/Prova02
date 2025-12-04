@@ -1,0 +1,2 @@
+C:\Users\Casa\Source\Repos\Prova02\obj\Debug\Prova02.csproj.AssemblyReference.cache
+C:\Users\Casa\Source\Repos\Prova02\obj\Debug\Prova02.csproj.CoreCompileInputs.cache

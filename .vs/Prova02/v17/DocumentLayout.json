@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Casa\\source\\repos\\Prova02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|c:\\users\\casa\\source\\repos\\prova02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|c:\\users\\casa\\source\\repos\\prova02\\ordemservi\u00E7o.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|solutionrelative:ordemservi\u00E7o.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|c:\\users\\casa\\source\\repos\\prova02\\itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|solutionrelative:itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|c:\\users\\casa\\source\\repos\\prova02\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|solutionrelative:servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|c:\\users\\casa\\source\\repos\\prova02\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|solutionrelative:veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|c:\\users\\casa\\source\\repos\\prova02\\clientepj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|solutionrelative:clientepj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|c:\\users\\casa\\source\\repos\\prova02\\clientepf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|solutionrelative:clientepf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|c:\\users\\casa\\source\\repos\\prova02\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A7A747-A4C0-45A7-B483-7387282C2971}|Prova02.csproj|solutionrelative:cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Casa\\source\\repos\\Prova02\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Casa\\source\\repos\\Prova02\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:42:37.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdemServi\u00E7o.cs",
+              "DocumentMoniker": "C:\\Users\\Casa\\source\\repos\\Prova02\\OrdemServi\u00E7o.cs",
+              "RelativeDocumentMoniker": "OrdemServi\u00E7o.cs",
+              "ToolTip": "C:\\Users\\Casa\\source\\repos\\Prova02\\OrdemServi\u00E7o.cs",
+              "RelativeToolTip": "OrdemServi\u00E7o.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:40:13.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItemServico.cs",
+              "DocumentMoniker": "C:\\Users\\Casa\\source\\repos\\Prova02\\ItemServico.cs",
+              "RelativeDocumentMoniker": "ItemServico.cs",
+              "ToolTip": "C:\\Users\\Casa\\source\\repos\\Prova02\\ItemServico.cs",
+              "RelativeToolTip": "ItemServico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:39:01.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Servico.cs",
+              "DocumentMoniker": "C:\\Users\\Casa\\source\\repos\\Prova02\\Servico.cs",
+              "RelativeDocumentMoniker": "Servico.cs",
+              "ToolTip": "C:\\Users\\Casa\\source\\repos\\Prova02\\Servico.cs",
+              "RelativeToolTip": "Servico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:38:03.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Veiculo.cs",
+              "DocumentMoniker": "C:\\Users\\Casa\\source\\repos\\Prova02\\Veiculo.cs",
+              "RelativeDocumentMoniker": "Veiculo.cs",
+              "ToolTip": "C:\\Users\\Casa\\source\\repos\\Prova02\\Veiculo.cs",
+              "RelativeToolTip": "Veiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:36:45.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientePJ.cs",
+              "DocumentMoniker": "C:\\Users\\Casa\\source\\repos\\Prova02\\ClientePJ.cs",
+              "RelativeDocumentMoniker": "ClientePJ.cs",
+              "ToolTip": "C:\\Users\\Casa\\source\\repos\\Prova02\\ClientePJ.cs",
+              "RelativeToolTip": "ClientePJ.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:35:18.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientePF.cs",
+              "DocumentMoniker": "C:\\Users\\Casa\\source\\repos\\Prova02\\ClientePF.cs",
+              "RelativeDocumentMoniker": "ClientePF.cs",
+              "ToolTip": "C:\\Users\\Casa\\source\\repos\\Prova02\\ClientePF.cs",
+              "RelativeToolTip": "ClientePF.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:33:25.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Casa\\source\\repos\\Prova02\\Cliente.cs",
+              "RelativeDocumentMoniker": "Cliente.cs",
+              "ToolTip": "C:\\Users\\Casa\\source\\repos\\Prova02\\Cliente.cs",
+              "RelativeToolTip": "Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:30:19.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
